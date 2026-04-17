@@ -1,0 +1,22 @@
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Databases
+db.sqlite3
+chroma_db/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scraper / Driver logs
+chromedriver.log
+geckodriver.log
+
+# Django Media/Static
+media/
+static_root/

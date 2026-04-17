@@ -1,0 +1,9 @@
+django
+djangorestframework
+django-cors-headers
+python-dotenv
+google-generativeai
+chromadb
+sentence-transformers
+selenium
+webdriver-manager
